@@ -11,7 +11,11 @@ package nl.novi.jp.methods.junior;
 
 public class JuniorThree {
     public static void main(String[] args) {
-
+        //negativeNumberChecker(-9);
+        //negativeNumberChecker(9);
+        //negativeNumberChecker();
+        //negativeNumberChecker("Dit is een test");
+        //negativeNumberChecker(2678987656876);
     }
 
     public static void negativeNumberChecker(int number) {
