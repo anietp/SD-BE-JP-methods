@@ -10,4 +10,11 @@ package nl.novi.jp.methods.junior;
  */
 
 public class JuniorFive {
+    public static void main(String[] args) {
+        printInUpperCase("hello world!");
+    }
+
+    public static void printInUpperCase(String text) {
+        System.out.println(text.toUpperCase());
+    }
 }
